@@ -4,18 +4,122 @@ https://nx.dev/
 
 ## NX plugins
 
+## Shared features as possibility
+
+=> make and or give example of microfrontends setup for reactjs, angular, and also the both of them combined
+=> 
 
 ## Shared libraries 
 
+## Frontend
 
-## Angular
+### Angular
+
+Angular 22
+Signals
+Typescript
+Angular router
+Vite
+Vitest
+Playwright for e2e testing
+
+### Reactjs
+
+Reactjs v19.3
+Typescript
+Tanstack Router
+Vite
+Vitest
+Zustand
+Tanstack query
+Lucide React for icons
+Zod
+Motion for Reactjs
+@tanstack/react-form
+Playwright for e2e testing
+
+- https://tanstack.com/
+- https://react.dev/
+
+### Plain typescript
 
 
-## Reactjs
+## Backend
+
+### E2e testing real life
+
+=> make a maven java 21 or 25 project with rest-assured v7.0.0 full setup to test all possible endpoints in unit test cases for different environments urls, all managed with a .env file or something similar
+
+- https://mvnrepository.com/artifact/io.rest-assured/rest-assured
+- https://rest-assured.io/
+
+### Expressjs typescript
+
+- 
+
+### java maven spring boot
+
+- maven
+- java
+- spring boot version 4.2.0
+- group: be.filipvde.programming
+- artifactname: cv-resume-builder
+- package name: be.filipvde.programming.cvresumebuilder
+- java 21 or 25
+- yaml structure for application properties
+
+### Packages
+
+Lombok
+Spring Boot Configration processor
+Docker compose support
+Spring boot modulith
+Spring boot Web
+Spring boot http client
+Springdoc Openapi
+Spring Security
+Spring Oauth2 jwt with keycloak for users permissions, roles, etc.
+Spring data JPA
+Flyway migration
+Postgresql
+Spring boot Validation
+Spring boot Actuators
+Testcontainers
+Docker
+Junit5 or junit6 if possible
+Mockito
+
+### Features needed:
+hexagonal architecture correctly setup
 
 
-## Plain typescript
+=> Extra features
+Make 2 example custom spring boot starter projects that can be used in the spring boot backend server as example for features
+
+## general features
 
 
-## java maven spring boot
+## Openapi
+
+https://openapi-generator.tech/
+https://github.com/openapitools/openapi-generator
+
+
+
+
+
+## Links
+
+https://start.spring.io/
+https://playwright.dev/
+https://vite.dev/
+https://vitest.dev/
+https://angular.dev/
+
+
+
+
+
+https://docs.google.com/document/d/1FXm8JA6rKxGzr-gM0oWDLxGB21kSCHtWQxEi-6mtcGc/edit?tab=t.0
+
 
