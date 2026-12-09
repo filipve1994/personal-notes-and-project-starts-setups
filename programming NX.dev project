@@ -7,7 +7,7 @@ https://nx.dev/
 ## Shared features as possibility
 
 => make and or give example of microfrontends setup for reactjs, angular, and also the both of them combined
-=> 
+=> save the translations for angular and reactjs in a shared lib/package/folder
 
 ## Shared libraries 
 
@@ -22,6 +22,9 @@ Angular router
 Vite
 Vitest
 Playwright for e2e testing
+use ngx-translate for translations and use json files to manage the translations
+
+- https://ngx-translate.org/
 
 ### Reactjs
 
@@ -30,6 +33,7 @@ Typescript
 Tanstack Router
 Vite
 Vitest
+use react-i18next for translations and use json files to manage the translations
 Zustand
 Tanstack query
 Lucide React for icons
@@ -38,6 +42,7 @@ Motion for Reactjs
 @tanstack/react-form
 Playwright for e2e testing
 
+- https://www.i18next.com/react
 - https://tanstack.com/
 - https://tanstack.com/router/latest
 - https://tanstack.com/query/latest
